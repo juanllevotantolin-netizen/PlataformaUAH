@@ -1,0 +1,10 @@
+{
+  "description": "Presenta una web alineada con la identidad visual y la estructura del proyecto, ofreciendo a sus usuarios una experiencia clara y coherente.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
