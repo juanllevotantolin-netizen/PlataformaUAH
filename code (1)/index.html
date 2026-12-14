@@ -1,0 +1,1682 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- figma:head-start -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CinemateCAV</title>
+    <link rel="stylesheet" href="/src/index.css" />
+    <!-- figma:head-end -->
+  </head>
+  <body>
+    <!-- figma:body-start -->
+    <!-- Inicio: visible directamente en el documento HTML. -->
+    <div id="root">
+      <div class="flex min-h-svh flex-col bg-[#050505] text-white">
+      <header class="border-b border-white/15 bg-[#050505] text-white">
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-4 sm:px-8 lg:px-12"><a class="inline-flex min-h-11 shrink-0 items-center gap-3" aria-label="Cinemate CAV, inicio" href="/"><img src="/src/assets/identity/cinemate-logo.png" alt="" width="198" height="290" class="h-11 w-auto"/><span class="brand-font leading-[.8] text-[#e1a200] text-lg">CINEMATE<span class="block text-right text-[.72em] text-white">CAV</span></span></a>
+      <nav aria-label="Navegación principal" class="w-full lg:w-auto">
+      <ul class="flex flex-wrap gap-x-1 gap-y-1 sm:gap-x-2">
+      <li><a aria-current="page" class="inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-bold transition-colors bg-[#0855c9] text-white" href="/"><img src="/src/assets/identity/nav-inicio.png" alt="" width="18" height="18" class="size-[18px] shrink-0 object-contain"/>Inicio</a>
+      </li>
+      <li><a class="inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-bold transition-colors text-[#e2e5eb] hover:bg-white/10" href="/catalogo"><img src="/src/assets/identity/nav-catalogo.png" alt="" width="18" height="18" class="size-[18px] shrink-0 object-contain"/>Catálogo</a>
+      </li>
+      <li><a class="inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-bold transition-colors text-[#e2e5eb] hover:bg-white/10" href="/categorias"><img src="/src/assets/identity/nav-categorias.png" alt="" width="18" height="18" class="size-[18px] shrink-0 object-contain"/>Categorías</a>
+      </li>
+      <li><a class="inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-bold transition-colors text-[#e2e5eb] hover:bg-white/10" href="/promociones"><img src="/src/assets/identity/nav-promociones.png" alt="" width="18" height="18" class="size-[18px] shrink-0 object-contain"/>Promociones</a>
+      </li>
+      <li><a class="inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-bold transition-colors text-[#e2e5eb] hover:bg-white/10" href="/sobre-cinemate"><img src="/src/assets/identity/nav-sobre.png" alt="" width="18" height="18" class="size-[18px] shrink-0 object-contain"/>Sobre CinemateCAV</a>
+      </li>
+      <li><a class="inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-bold transition-colors bg-[#e1a200] text-[#050505] hover:bg-white" href="/publica">Publica tu proyecto</a>
+      </li>
+      </ul>
+      </nav>
+      </div>
+      </header>
+      <main class="mx-auto w-full max-w-[1440px] flex-1 px-5 py-5 sm:px-8 sm:py-8 lg:px-12">
+      <form role="search" aria-label="Buscador de proyectos" class="mb-5 flex flex-col gap-3 rounded-2xl border border-white/15 bg-[#0b1426] p-4 sm:flex-row sm:items-end sm:gap-5 sm:p-5" action="/catalogo" method="get"><label class="block min-w-0 flex-1"><span class="mb-2 block text-sm font-bold text-[#e1a200]">Busca en CinemateCAV</span><span class="flex items-center gap-3 rounded-xl border border-white/30 bg-[#050505] px-3"><img src="/src/assets/identity/buscar.png" alt="" width="21" height="21" class="size-5 shrink-0 object-contain"/><input type="search" placeholder="Título, dirección, género o palabras clave…" class="min-h-12 min-w-0 flex-1 rounded-md bg-transparent px-1 text-base text-white placeholder:text-[#b9c1ce]" name="q"/></span></label><button type="submit" class="min-h-12 rounded-xl bg-[#e1a200] px-6 text-sm font-bold text-[#050505] hover:bg-white">Buscar</button>
+      </form>
+      <section aria-labelledby="landing-title" class="rounded-[1.75rem] border border-white/15 bg-[radial-gradient(ellipse_at_top_right,#182d55_0%,#0b1426_48%,#08090d_100%)] p-5 sm:p-8 lg:p-12">
+      <div class="min-w-0">
+      <p class="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-wider text-[#e1a200]"><span aria-hidden="true" class="size-2 shrink-0 rounded-full bg-[#e1a200]"></span>Comunicación Audiovisual · Universidad de Alcalá
+      </p>
+      <h1 id="landing-title" class="brand-font flex items-center gap-2.5 text-[clamp(1.625rem,6.8vw,6.3rem)] leading-[.95] tracking-[-.045em] text-[#e1a200] sm:gap-4 md:text-[clamp(2.5rem,5.6vw,6.3rem)] lg:gap-6"><img src="/src/assets/identity/cinemate-logo.png" alt="" width="198" height="290" class="h-[1.35em] w-auto shrink-0"/><span>CINEMATECAV</span>
+      </h1>
+      <p class="mt-5 max-w-md text-base leading-7 text-[#e3e6ee] sm:mt-7">Plataforma web gratuita destinada a la divulgación de proyectos realizados por alumnos de Comunicación Audiovisual en la UAH.
+      </p>
+      </div>
+      </section>
+      <section aria-labelledby="featured-title" class="mt-9 sm:mt-12">
+      <div class="mb-5 flex flex-wrap items-center justify-between gap-x-5 gap-y-1">
+      <h2 id="featured-title" class="brand-font text-3xl text-[#e1a200] sm:text-4xl">Lo más relevante
+      </h2><a class="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[#e1a200] underline underline-offset-4 hover:text-white" href="/catalogo">Ver todo el catálogo <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+      <li><a class="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/20 bg-[#101117] transition-colors hover:border-[#e1a200]" href="/catalogo/santa-agueda">
+      <div class="relative isolate grid aspect-[16/10] place-items-center overflow-hidden bg-linear-to-br from-[#e1a200] via-[#8d4710] to-[#130b03]">
+      <div class="absolute inset-0 -z-10 bg-black/45">
+      </div><img src="/src/assets/identity/destacado.png" alt="" width="76" height="76" class="size-10 object-contain transition-transform group-hover:scale-110 sm:size-16"/><img src="/src/assets/identity/santa-agueda.webp" alt="Imagen de Santa Águeda" class="absolute inset-0 h-full w-full object-cover object-[center_58%]"/><span aria-hidden="true" class="absolute left-3 top-3 rounded-full bg-black/85 px-2 py-1 font-mono text-xs font-bold text-white sm:left-4 sm:top-4">01</span>
+      </div>
+      <div class="p-3 sm:p-4">
+      <h3 class="brand-font text-lg leading-tight text-[#ffcf50] group-hover:text-white sm:text-xl">Santa Águeda
+      </h3>
+      <p class="mt-1.5 text-sm text-[#d1d6e0]">Cortometraje
+      </p>
+      </div></a>
+      </li>
+      <li><a class="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/20 bg-[#101117] transition-colors hover:border-[#e1a200]" href="/catalogo?q=El+baile">
+      <div class="relative isolate grid aspect-[16/10] place-items-center overflow-hidden bg-linear-to-br from-[#0868d8] via-[#102d56] to-[#05080c]">
+      <div class="absolute inset-0 -z-10 bg-black/45">
+      </div><img src="/src/assets/identity/destacado.png" alt="" width="76" height="76" class="size-10 object-contain transition-transform group-hover:scale-110 sm:size-16"/><img src="/src/assets/projects/el-baile.webp" alt="Imagen de El baile" class="absolute inset-0 h-full w-full object-cover object-center"/><span aria-hidden="true" class="absolute left-3 top-3 rounded-full bg-black/85 px-2 py-1 font-mono text-xs font-bold text-white sm:left-4 sm:top-4">02</span>
+      </div>
+      <div class="p-3 sm:p-4">
+      <h3 class="brand-font text-lg leading-tight text-[#ffcf50] group-hover:text-white sm:text-xl">El baile
+      </h3>
+      <p class="mt-1.5 text-sm text-[#d1d6e0]">Cortometraje
+      </p>
+      </div></a>
+      </li>
+      <li><a class="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/20 bg-[#101117] transition-colors hover:border-[#e1a200]" href="/catalogo?q=Mala+hierba">
+      <div class="relative isolate grid aspect-[16/10] place-items-center overflow-hidden bg-linear-to-br from-[#78aa62] via-[#294f29] to-[#071007]">
+      <div class="absolute inset-0 -z-10 bg-black/45">
+      </div><img src="/src/assets/identity/destacado.png" alt="" width="76" height="76" class="size-10 object-contain transition-transform group-hover:scale-110 sm:size-16"/><img src="/src/assets/projects/mala-hierba.webp" alt="Imagen de Mala hierba" class="absolute inset-0 h-full w-full object-cover object-center"/><span aria-hidden="true" class="absolute left-3 top-3 rounded-full bg-black/85 px-2 py-1 font-mono text-xs font-bold text-white sm:left-4 sm:top-4">03</span>
+      </div>
+      <div class="p-3 sm:p-4">
+      <h3 class="brand-font text-lg leading-tight text-[#ffcf50] group-hover:text-white sm:text-xl">Mala hierba
+      </h3>
+      <p class="mt-1.5 text-sm text-[#d1d6e0]">Cortometraje
+      </p>
+      </div></a>
+      </li>
+      <li><a class="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/20 bg-[#101117] transition-colors hover:border-[#e1a200]" href="/catalogo?q=Kolyada">
+      <div class="relative isolate grid aspect-[16/10] place-items-center overflow-hidden bg-linear-to-br from-[#8857d9] via-[#38245b] to-[#0b0710]">
+      <div class="absolute inset-0 -z-10 bg-black/45">
+      </div><img src="/src/assets/identity/destacado.png" alt="" width="76" height="76" class="size-10 object-contain transition-transform group-hover:scale-110 sm:size-16"/><img src="/src/assets/projects/kolyada.webp" alt="Imagen de Kolyada" class="absolute inset-0 h-full w-full object-cover object-center"/><span aria-hidden="true" class="absolute left-3 top-3 rounded-full bg-black/85 px-2 py-1 font-mono text-xs font-bold text-white sm:left-4 sm:top-4">04</span>
+      </div>
+      <div class="p-3 sm:p-4">
+      <h3 class="brand-font text-lg leading-tight text-[#ffcf50] group-hover:text-white sm:text-xl">Kolyada
+      </h3>
+      <p class="mt-1.5 text-sm text-[#d1d6e0]">Cortometraje
+      </p>
+      </div></a>
+      </li>
+      </ul>
+      </section>
+      <section aria-labelledby="intro-title" class="mt-8 rounded-[1.75rem] border border-white/15 bg-[#0b1426] p-5 sm:p-8 lg:p-10">
+      <h2 id="intro-title" class="brand-font text-3xl text-[#e1a200] sm:text-4xl">El proyecto
+      </h2>
+      <dl class="mt-6 grid gap-x-8 gap-y-6 border-t border-white/15 pt-6 md:grid-cols-3">
+      <div>
+      <dt class="brand-font text-xl text-white">El nombre
+      </dt>
+      <dd class="mt-2 text-sm leading-6 text-[#d7deea]">CinemateCAV juega con la palabra «cinemateca», un archivo de proyectos audiovisuales, y las siglas CAV, que hacen referencia a Comunicación Audiovisual.
+      </dd>
+      </div>
+      <div>
+      <dt class="brand-font text-xl text-white">La misión
+      </dt>
+      <dd class="mt-2 text-sm leading-6 text-[#d7deea]">Distribuir y dar a conocer los trabajos de estudiantes de CAV de todos los cursos y años académicos, para promocionar la Universidad de Alcalá, el grado, sus estudiantes y sus proyectos.
+      </dd>
+      </div>
+      <div>
+      <dt class="brand-font text-xl text-white">A quién se dirige
+      </dt>
+      <dd class="mt-2 text-sm leading-6 text-[#d7deea]">A cualquier persona interesada en conocer los proyectos del alumnado de Comunicación Audiovisual de la Universidad de Alcalá, desde la inauguración del grado.
+      </dd>
+      </div>
+      </dl>
+      <p class="mt-6 border-t border-white/15 pt-4 text-sm leading-6 text-[#d7deea]">Proyecto de Inés Mediavilla, Juan Llevot, Wenqi Qiu, Agustín Olivera y Julián González.
+      </p>
+      </section>
+      </main>
+      <footer class="border-t border-white/10">
+      <p class="mx-auto max-w-[1440px] px-5 py-5 text-sm text-[#c0c4ce] sm:px-8 lg:px-12">© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá
+      </p>
+      </footer>
+      </div>
+    </div>
+
+    <!-- Vista: /catalogo -->
+    <template data-page="/catalogo">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute -right-24 -top-24 h-[430px] w-[430px] rounded-full border-[80px] border-[#0755c9]/15">
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+      <p class="eyebrow">Archivo audiovisual
+      </p>
+      <h1 class="brand-font mt-5 max-w-5xl text-[clamp(2.3rem,8vw,7rem)] leading-[.9] tracking-[-.05em] [overflow-wrap:anywhere]">CATÁLOGO
+      </h1>
+      <p class="mt-6 max-w-2xl text-base leading-7 text-[#c9cdd7] sm:text-lg">Descubre los proyectos más relevantes o utiliza el buscador y los filtros para encontrar un trabajo.
+      </p>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <div hidden data-promotion class="mb-5 flex flex-wrap items-center gap-4 text-sm"><strong class="text-[#e1a200]"></strong><a href="/catalogo" class="inline-flex min-h-11 items-center underline">Ver todas las promociones</a>
+      </div>
+      <div class="mb-6 grid gap-5 border-b border-white/10 pb-6 sm:grid-cols-[1fr_auto] sm:items-end"><label class="flex max-w-2xl items-center gap-4"><span class="size-6 shrink-0 text-[#c9cdd7]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg></span><input data-project-search type="search" aria-label="Buscar en el catálogo" class="min-h-11 w-full bg-transparent py-3 text-base placeholder:text-[#aeb5c3]" placeholder="Título, dirección, género o palabras clave..."/></label><label class="flex flex-wrap items-center gap-3 text-sm font-bold">Ordenar por<select data-project-order class="min-h-11 rounded-xl border border-white/25 bg-[#15171d] px-3"><option value="relevancia" selected="">Lo más relevante</option><option value="reciente">Año: más reciente</option><option value="antiguo">Año: más antiguo</option></select></label>
+      </div>
+      <div class="mb-10 flex flex-wrap gap-2"><button data-project-filter="Todo" aria-pressed="true" class="filter-chip min-h-11 !text-sm !text-[#e5e8ef] active">Todo</button><button data-project-filter="Cortometraje" aria-pressed="false" class="filter-chip min-h-11 !text-sm !text-[#e5e8ef] ">Cortometraje</button><button data-project-filter="Fotografía" aria-pressed="false" class="filter-chip min-h-11 !text-sm !text-[#e5e8ef] ">Fotografía</button>
+      </div>
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <article data-keywords="comedia Julia García Concha Castro Jimena Ramírez" class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#e1a200] via-[#8d4710] to-[#130b03]">
+      <div class="poster-art !inset-[5%_15%]"><span>S</span>
+      </div><img src="/src/assets/identity/santa-agueda.webp" alt="Imagen de Santa Águeda" class="absolute inset-0 h-full w-full object-cover object-[center_30%]"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-widest">Cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-xs font-bold text-white/35">01</span>
+      </div>
+      <div class="flex items-start justify-between px-2 pt-5">
+      <div>
+      <h2 class="brand-font text-2xl"><a class="inline-flex min-h-11 items-center underline decoration-[#e1a200] underline-offset-4 hover:text-[#e1a200]" href="/catalogo/santa-agueda">Santa Águeda</a>
+      </h2>
+      <p data-project-credit class="mt-2 text-sm text-[#c9cdd7]">Por Elisa Aymí
+      </p>
+      </div><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#0868d8] via-[#102d56] to-[#05080c]">
+      <div class="poster-art !inset-[5%_15%]"><span>E</span>
+      </div><img src="/src/assets/projects/el-baile.webp" alt="Imagen de El baile" class="absolute inset-0 h-full w-full object-cover object-center"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/85 px-3 py-1.5 text-xs font-bold tracking-wide">cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-xs font-bold text-white/35">02</span>
+      </div>
+      <div class="flex items-start justify-between px-2 pt-5">
+      <div>
+      <h2 class="brand-font text-2xl">El baile
+      </h2>
+      <p data-project-credit class="mt-2 text-sm text-[#c9cdd7]">Por Lucía González
+      </p>
+      </div><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#78aa62] via-[#294f29] to-[#071007]">
+      <div class="poster-art !inset-[5%_15%]"><span>M</span>
+      </div><img src="/src/assets/projects/mala-hierba.webp" alt="Imagen de Mala hierba" class="absolute inset-0 h-full w-full object-cover object-center"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/85 px-3 py-1.5 text-xs font-bold tracking-wide">cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-xs font-bold text-white/35">03</span>
+      </div>
+      <div class="flex items-start justify-between px-2 pt-5">
+      <div>
+      <h2 class="brand-font text-2xl">Mala hierba
+      </h2>
+      <p data-project-credit class="mt-2 text-sm text-[#c9cdd7]">Por Ramón Polanco
+      </p>
+      </div><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#8857d9] via-[#38245b] to-[#0b0710]">
+      <div class="poster-art !inset-[5%_15%]"><span>K</span>
+      </div><img src="/src/assets/projects/kolyada.webp" alt="Imagen de Kolyada" class="absolute inset-0 h-full w-full object-cover object-center"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/85 px-3 py-1.5 text-xs font-bold tracking-wide">cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-xs font-bold text-white/35">04</span>
+      </div>
+      <div class="flex items-start justify-between px-2 pt-5">
+      <div>
+      <h2 class="brand-font text-2xl">Kolyada
+      </h2>
+      <p data-project-credit class="mt-2 text-sm text-[#c9cdd7]">Por Diana Lolbeh
+      </p>
+      </div><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      </article>
+      <article class="group relative rounded-[1.5rem]">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-black">
+      <div class="poster-art !inset-[5%_15%]"><span>L</span>
+      </div><img src="/src/assets/projects/la-creativa.webp" alt="La creativa 2024–25" width="1200" height="551" class="absolute inset-0 h-full w-full bg-black object-contain"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-widest">Fotografía</span><span data-project-number class="absolute bottom-4 right-5 text-xs font-bold text-white/35">05</span>
+      </div>
+      <div class="flex items-start justify-between px-2 pt-5">
+      <div>
+      <h2 class="brand-font text-2xl"><a href="https://vimeo.com/1255109568?share=copy&amp;fl=sv&amp;fe=ci" aria-label="Ver La creativa en Vimeo" class="underline decoration-[#e1a200] underline-offset-4 after:absolute after:inset-0 after:rounded-[1.5rem] group-hover:text-[#e1a200] focus-visible:after:outline-2 focus-visible:after:outline-offset-4 focus-visible:after:outline-[#e1a200]">La creativa</a>
+      </h2>
+      <p data-project-credit class="mt-2 text-sm text-[#c9cdd7]">Por Producción
+      </p>
+      </div><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#df4b35] via-[#61241d] to-[#0f0605]">
+      <div class="poster-art !inset-[5%_15%]"><span>T</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-widest">Cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-xs font-bold text-white/35">06</span>
+      </div>
+      <div class="flex items-start justify-between px-2 pt-5">
+      <div>
+      <h2 class="brand-font text-2xl">Todo lo que queda
+      </h2>
+      <p data-project-credit class="mt-2 text-sm text-[#c9cdd7]">Por Álex Vera
+      </p>
+      </div><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      </article>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 text-xs text-white/40 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-4 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver a la web raíz</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /catalogo/santa-agueda -->
+    <template data-page="/catalogo/santa-agueda">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute -right-24 -top-24 h-[430px] w-[430px] rounded-full border-[80px] border-[#0755c9]/15">
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+      <p class="eyebrow">Ficha audiovisual
+      </p>
+      <h1 class="brand-font mt-5 max-w-5xl text-[clamp(2.3rem,8vw,7rem)] leading-[.9] tracking-[-.05em] [overflow-wrap:anywhere]">SANTA ÁGUEDA
+      </h1>
+      <p class="mt-6 max-w-2xl text-base leading-7 text-[#c9cdd7] sm:text-lg">Cortometraje dirigido por Elisa Aymí.
+      </p>
+      </div>
+      </section>
+      <section class="section-shell !pt-12"><a class="mb-6 inline-flex min-h-11 items-center text-sm font-bold text-[#e1a200] underline" href="/catalogo">Volver al catálogo</a>
+      <div class="grid gap-8 sm:grid-cols-[minmax(0,340px)_minmax(0,1fr)] sm:items-start">
+      <figure class="relative grid aspect-[341/485] place-items-center overflow-hidden rounded-2xl bg-[#221a13] p-6 text-center">
+      <figcaption class="brand-font text-3xl">Santa Águeda
+      </figcaption><img src="/src/assets/identity/santa-agueda.webp" alt="Cartel del cortometraje Santa Águeda" class="absolute inset-0 h-full w-full object-cover"/>
+      </figure>
+      <div class="rounded-2xl border border-white/15 bg-[#101117] p-5 sm:p-7">
+      <h2 class="brand-font text-2xl text-[#e1a200]">Créditos
+      </h2>
+      <dl class="mt-4 divide-y divide-white/10">
+      <div class="grid gap-1 py-3 sm:grid-cols-[7rem_1fr]">
+      <dt class="text-sm font-bold">Año
+      </dt>
+      <dd class="text-sm text-[#c9cdd7]">2026
+      </dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[7rem_1fr]">
+      <dt class="text-sm font-bold">Género
+      </dt>
+      <dd class="text-sm text-[#c9cdd7]">Comedia
+      </dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[7rem_1fr]">
+      <dt class="text-sm font-bold">Dirección
+      </dt>
+      <dd class="text-sm text-[#c9cdd7]">Elisa Aymí
+      </dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[7rem_1fr]">
+      <dt class="text-sm font-bold">Guion
+      </dt>
+      <dd class="text-sm text-[#c9cdd7]">Elisa Aymí y Julia García
+      </dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[7rem_1fr]">
+      <dt class="text-sm font-bold">Reparto
+      </dt>
+      <dd class="text-sm text-[#c9cdd7]">Concha Castro y Jimena Ramírez, entre otras personas
+      </dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[7rem_1fr]">
+      <dt class="text-sm font-bold">Producción
+      </dt>
+      <dd class="text-sm text-[#c9cdd7]">Óscar Meco y María Pardo
+      </dd>
+      </div>
+      </dl>
+      <h2 class="brand-font mt-6 text-2xl text-[#e1a200]">Comentarios
+      </h2>
+      <p class="mt-2 text-sm text-[#c9cdd7]">No hay comentarios publicados.
+      </p>
+      </div>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 text-xs text-white/40 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-4 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver a la web raíz</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias -->
+    <template data-page="/categorias">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute -right-24 -top-24 h-[430px] w-[430px] rounded-full border-[80px] border-[#0755c9]/15">
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+      <p class="eyebrow">Formatos audiovisuales
+      </p>
+      <h1 class="brand-font mt-5 max-w-5xl text-[clamp(2.3rem,8vw,7rem)] leading-[.9] tracking-[-.05em] [overflow-wrap:anywhere]">CATEGORÍAS
+      </h1>
+      <p class="mt-6 max-w-2xl text-base leading-7 text-[#c9cdd7] sm:text-lg">Cortometrajes, mediometrajes, videoclips, entrevistas, documentales y otros formatos realizados por el alumnado.
+      </p>
+      </div>
+      </section>
+      <section class="section-shell">
+      <div class="grid border-l border-t border-white/10 sm:grid-cols-2 lg:grid-cols-3"><a class="category-card group !min-h-[220px] gap-3" href="/categorias/cortometrajes">
+      <div class="min-w-0"><img src="/src/assets/identity/cortometrajes.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Cortometrajes
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a><a class="category-card group !min-h-[220px] gap-3" href="/categorias/mediometrajes">
+      <div class="min-w-0"><img src="/src/assets/identity/mediometrajes.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Mediometrajes
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a><a class="category-card group !min-h-[220px] gap-3" href="/categorias/reportajes">
+      <div class="min-w-0"><img src="/src/assets/identity/reportajes.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Reportajes
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a><a class="category-card group !min-h-[220px] gap-3" href="/categorias/videoclips">
+      <div class="min-w-0"><img src="/src/assets/identity/videoclips.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Videoclips
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a><a class="category-card group !min-h-[220px] gap-3" href="/categorias/entrevistas">
+      <div class="min-w-0"><img src="/src/assets/identity/entrevistas.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Entrevistas
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a><a class="category-card group !min-h-[220px] gap-3" href="/categorias/animacion">
+      <div class="min-w-0"><img src="/src/assets/identity/animacion.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Animación
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a><a class="category-card group !min-h-[220px] gap-3" href="/categorias/documentales">
+      <div class="min-w-0"><img src="/src/assets/identity/documentales.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Documentales
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a><a class="category-card group !min-h-[220px] gap-3" href="/categorias/fotografia">
+      <div class="min-w-0"><img src="/src/assets/identity/fotografia.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Fotografías
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a><a class="category-card group !min-h-[220px] gap-3" href="/categorias/otros-formatos">
+      <div class="min-w-0"><img src="/src/assets/identity/otros-formatos.png" alt="" width="56" height="56" class="shrink-0 object-contain h-14 w-14 object-left"/>
+      <h2 class="brand-font mt-7 text-2xl [overflow-wrap:anywhere] lg:text-3xl">Otros
+      </h2>
+      </div><span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/15 transition group-hover:bg-[#e1a200] group-hover:text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span></a>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 text-xs text-white/40 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-4 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver a la web raíz</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /promociones -->
+    <template data-page="/promociones">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute -right-24 -top-24 h-[430px] w-[430px] rounded-full border-[80px] border-[#0755c9]/15">
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+      <p class="eyebrow">Generaciones de creadores
+      </p>
+      <h1 class="brand-font mt-5 max-w-5xl text-[clamp(2.3rem,8vw,7rem)] leading-[.9] tracking-[-.05em] [overflow-wrap:anywhere]">PROMOCIONES
+      </h1>
+      <p class="mt-6 max-w-2xl text-base leading-7 text-[#c9cdd7] sm:text-lg">Un recorrido por los trabajos, voces y miradas de cada generación de Comunicación Audiovisual.
+      </p>
+      </div>
+      </section>
+      <section class="section-shell">
+      <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3"><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=2027"><img src="/src/assets/cinemate-hero.png" alt="" class="absolute inset-0 h-full w-full object-cover opacity-45 transition duration-700 group-hover:scale-105"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-6xl">2027</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=2026">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-6xl">2026</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=2025">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-6xl">2025</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=2024">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-6xl">2024</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=2023">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-6xl">2023</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=2022">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-6xl">2022</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=2021">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-6xl">2021</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=2020">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-6xl">2020</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a><a class="group relative min-h-[360px] overflow-hidden rounded-[1.75rem] bg-[#0755c9] p-8" href="/catalogo?promocion=anteriores">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent">
+      </div><span class="relative text-sm font-bold uppercase tracking-wider text-white">Archivo por promoción</span>
+      <div class="absolute inset-x-8 bottom-8 flex items-end justify-between"><span class="brand-font text-3xl">Más promociones</span><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-black"><span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></span>
+      </div></a>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 text-xs text-white/40 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-4 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver a la web raíz</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /sobre-cinemate -->
+    <template data-page="/sobre-cinemate">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute -right-24 -top-24 h-[430px] w-[430px] rounded-full border-[80px] border-[#0755c9]/15">
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+      <p class="eyebrow">Quiénes somos
+      </p>
+      <h1 class="brand-font mt-5 max-w-5xl text-[clamp(2.3rem,8vw,7rem)] leading-[.9] tracking-[-.05em] [overflow-wrap:anywhere]">SOBRE CINEMATECAV
+      </h1>
+      <p class="mt-6 max-w-2xl text-base leading-7 text-[#c9cdd7] sm:text-lg">CINEMATECAV es una gran plataforma web gratuita que tiene como finalidad promocionar y difundir las piezas y producciones audiovisuales realizadas por los alumnos y alumnas del grado en Comunicación Audiovisual en la Universidad de Alcalá.
+      </p>
+      </div>
+      </section>
+      <section aria-label="Conoce el proyecto" class="section-shell !pt-12">
+      <div class="max-w-3xl space-y-6 text-base leading-8 text-[#e0e4ec]">
+      <p>Contamos con todo tipo de formatos y proyectos, desde los más grandes y ambiciosos hasta los más sencillos y menos laboriosos. Todos tienen cabida en CINEMATECAV.
+      </p>
+      <p>Si eres estudiante, puedes publicar tus proyectos directamente. Si no sabes si estudiar el grado y quieres descubrir qué tipo de tareas te van a encargar en las diferentes asignaturas, ¡atrévete a descubrirlo! Si eres amante del mundo audiovisual y quieres saber qué se traen entre manos las nuevas generaciones, ¡echa un vistazo a nuestro catálogo!
+      </p>
+      </div>
+      <div class="mt-8 flex flex-wrap gap-3"><a href="mailto:cinematecav@uah.es" class="inline-flex min-h-11 items-center rounded-full border border-white/30 px-5 text-sm font-bold hover:bg-white/10">Ponte en contacto con nosotr@s</a><a class="inline-flex min-h-11 items-center rounded-full bg-[#e1a200] px-5 text-sm font-bold text-[#050505] hover:bg-white" href="/publica">Acceso al formulario</a><a class="inline-flex min-h-11 items-center px-3 text-sm font-bold text-[#e1a200] underline" href="/catalogo">Ver el catálogo</a>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 text-xs text-white/40 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-4 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver a la web raíz</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /publica -->
+    <template data-page="/publica">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute -right-24 -top-24 h-[430px] w-[430px] rounded-full border-[80px] border-[#0755c9]/15">
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+      <p class="eyebrow">Proyectos del alumnado
+      </p>
+      <h1 class="brand-font mt-5 max-w-5xl text-[clamp(2.3rem,8vw,7rem)] leading-[.9] tracking-[-.05em] [overflow-wrap:anywhere]">PUBLICA TU PROYECTO
+      </h1>
+      <p class="mt-6 max-w-2xl text-base leading-7 text-[#c9cdd7] sm:text-lg">La plataforma reúne piezas aportadas por los propios estudiantes y realizadas para el grado en Comunicación Audiovisual de la UAH.
+      </p>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <form id="publication-form" class="mx-auto grid max-w-4xl gap-7 rounded-[2rem] border border-white/10 bg-[#0a0a0a] p-6 sm:p-10 lg:grid-cols-2"><label class="form-field"><span>Nombre del proyecto</span><input required="" placeholder="Título de la pieza"/></label><label class="form-field"><span>Formato</span><select required=""><option value="" disabled="" selected="">Selecciona una categoría</option><option>Cortometrajes</option><option>Mediometrajes</option><option>Reportajes</option><option>Videoclips</option><option>Entrevistas</option><option>Animación</option><option>Documentales</option><option>Fotografías</option><option>Otros</option></select></label><label class="form-field"><span>Nombre y apellidos</span><input required="" placeholder="Tu nombre"/></label><label class="form-field"><span>Correo UAH</span><input required="" type="email" placeholder="nombre@edu.uah.es"/></label><label class="form-field"><span>Año de realización</span><input required="" type="number" min="2000" max="2030" placeholder="2026"/></label><label class="form-field"><span>Enlace de visionado</span><input required="" type="url" placeholder="https://..."/></label>
+      <div class="lg:col-span-2"><label class="form-field"><span>Cuéntanos sobre el proyecto</span><textarea required="" rows="5" placeholder="Sinopsis, equipo, asignatura y cualquier información relevante..."></textarea></label>
+      </div>
+      <div class="flex flex-col gap-5 lg:col-span-2 sm:flex-row sm:items-center sm:justify-between">
+      <p class="max-w-md text-sm leading-6 text-[#c9cdd7]">Formulario de demostración. No envía ni almacena datos.
+      </p><button type="submit" class="button-primary gap-3 !text-sm">Probar formulario <span class="h-5 w-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></button>
+      </div>
+      </form>
+      <div hidden id="publication-preview" tabindex="-1" class="rounded-[2rem] border border-[#e1a200]/40 bg-[#e1a200]/10 px-6 py-20 text-center">
+      <p role="status" class="brand-font text-4xl text-[#e1a200]">VISTA PREVIA COMPLETADA
+      </p>
+      <p class="mx-auto mt-4 max-w-lg text-[#c9cdd7]">Este formulario es una demostración. No se han enviado ni guardado tus datos.
+      </p><button type="button" class="button-primary mt-8 !text-sm">Volver al formulario</button>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 text-xs text-white/40 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-4 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver a la web raíz</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/cortometrajes -->
+    <template data-page="/categorias/cortometrajes">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/cortometrajes.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#e1a200">Ficción en formato breve
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Cortometrajes
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Historias condensadas, personajes inolvidables y nuevas formas de mirar el mundo en menos de treinta minutos.
+      </p>
+      <div class="mt-9 flex items-center gap-4 text-xs font-bold uppercase tracking-[.14em]"><span class="h-2 w-2 rounded-full" style="background:#e1a200;box-shadow:0 0 16px #e1a200"></span>47 piezas en el archivo
+      </div>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <div class="mb-12 flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-center md:justify-between"><label class="flex max-w-lg flex-1 items-center gap-3"><span class="h-5 w-5 text-white/35"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg></span><input data-project-search aria-label="Buscar en cortometrajes" class="w-full bg-transparent py-3 text-sm text-white outline-none placeholder:text-white/30" placeholder="Buscar en cortometrajes..."/></label>
+      <div class="flex items-center gap-3"><span class="text-[10px] font-bold uppercase tracking-[.16em] text-white/35">Ordenar por</span><select data-project-order aria-label="Ordenar por" class="rounded-full border border-white/15 bg-[#0b0b0b] px-4 py-2.5 text-xs font-bold text-white outline-none"><option selected="">Más recientes</option><option value="antiguo">Más antiguos</option></select>
+      </div>
+      </div>
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#e1a200] via-[#8d4710] to-[#130b03]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>S</span>
+      </div><img src="/src/assets/identity/santa-agueda.webp" alt="Imagen de Santa Águeda" class="absolute inset-0 h-full w-full object-cover object-center"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Cortometraje</span><a class="absolute right-5 top-5 grid h-11 w-11 place-items-center rounded-full bg-white text-black transition group-hover:bg-[#e1a200]" aria-label="Ver ficha de Santa Águeda" href="/catalogo/santa-agueda"><span class="h-4 w-4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span></a><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">01</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Santa Águeda
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Elisa Aymí · 14 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#0868d8] via-[#102d56] to-[#05080c]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>L</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">02</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">La última planta
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Marina Soto · 19 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#df4b35] via-[#61241d] to-[#0f0605]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>T</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">03</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Todo lo que queda
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Álex Vera · 11 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#78aa62] via-[#294f29] to-[#071007]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>D</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">04</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Domingos
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Nora Gil · 17 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#8857d9] via-[#38245b] to-[#0b0710]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>F</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">05</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Fuera de campo
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Julián Robles · 08 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#45b7b8] via-[#175253] to-[#061011]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>E</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Cortometraje</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">06</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">El pasillo
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Irene Pardo · 21 min
+      </p>
+      </div>
+      </article>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/mediometrajes -->
+    <template data-page="/categorias/mediometrajes">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/mediometrajes.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#e1a200">Formatos audiovisuales
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Mediometrajes
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Piezas de duración intermedia realizadas por estudiantes de Comunicación Audiovisual.
+      </p>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      </div>
+      <div class="py-20 text-center">
+      <p class="brand-font text-3xl text-white">Todavía no hay proyectos en esta categoría
+      </p>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/reportajes -->
+    <template data-page="/categorias/reportajes">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/reportajes.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#e1a200">Formatos audiovisuales
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Reportajes
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Trabajos que investigan y documentan temas de interés a través del lenguaje audiovisual.
+      </p>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      </div>
+      <div class="py-20 text-center">
+      <p class="brand-font text-3xl text-white">Todavía no hay proyectos en esta categoría
+      </p>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/videoclips -->
+    <template data-page="/categorias/videoclips">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/videoclips.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#86c96f">Música que también se mira
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Videoclips
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Experimentación visual, ritmo y puesta en escena al servicio de artistas y sonidos que nacen dentro y fuera del campus.
+      </p>
+      <div class="mt-9 flex items-center gap-4 text-xs font-bold uppercase tracking-[.14em]"><span class="h-2 w-2 rounded-full" style="background:#86c96f;box-shadow:0 0 16px #86c96f"></span>28 piezas en el archivo
+      </div>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <div class="mb-12 flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-center md:justify-between"><label class="flex max-w-lg flex-1 items-center gap-3"><span class="h-5 w-5 text-white/35"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg></span><input data-project-search aria-label="Buscar en videoclips" class="w-full bg-transparent py-3 text-sm text-white outline-none placeholder:text-white/30" placeholder="Buscar en videoclips..."/></label>
+      <div class="flex items-center gap-3"><span class="text-[10px] font-bold uppercase tracking-[.16em] text-white/35">Ordenar por</span><select data-project-order aria-label="Ordenar por" class="rounded-full border border-white/15 bg-[#0b0b0b] px-4 py-2.5 text-xs font-bold text-white outline-none"><option selected="">Más recientes</option><option value="antiguo">Más antiguos</option></select>
+      </div>
+      </div>
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#78aa62] via-[#294f29] to-[#071007]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>M</span>
+      </div><img src="/src/assets/projects/mala-hierba.webp" alt="Imagen de Mala hierba" class="absolute inset-0 h-full w-full object-cover object-center"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Videoclip</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">01</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Mala hierba
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Nora Gil · 04 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#8857d9] via-[#38245b] to-[#0b0710]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>N</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Videoclip</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">02</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Neón
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Diego Arce · 03 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#e1a200] via-[#8d4710] to-[#130b03]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>C</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Videoclip</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">03</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Cerca del sol
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Laura Cano · 05 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#0868d8] via-[#102d56] to-[#05080c]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>S</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Videoclip</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">04</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Sin señal
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Hugo Sanz · 04 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#df4b35] via-[#61241d] to-[#0f0605]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>P</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Videoclip</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">05</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Pulsar
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por María Navas · 03 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#45b7b8] via-[#175253] to-[#061011]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>A</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Videoclip</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">06</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Azotea
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Izan Rey · 05 min
+      </p>
+      </div>
+      </article>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/entrevistas -->
+    <template data-page="/categorias/entrevistas">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/entrevistas.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#e1a200">Formatos audiovisuales
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Entrevistas
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Conversaciones y testimonios grabados por estudiantes de Comunicación Audiovisual.
+      </p>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      </div>
+      <div class="py-20 text-center">
+      <p class="brand-font text-3xl text-white">Todavía no hay proyectos en esta categoría
+      </p>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/animacion -->
+    <template data-page="/categorias/animacion">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/animacion.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#a983ff">Imaginación fotograma a fotograma
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Animación
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Universos que cobran vida a través del 2D, el 3D, el stop motion y todas las técnicas que todavía están por inventar.
+      </p>
+      <div class="mt-9 flex items-center gap-4 text-xs font-bold uppercase tracking-[.14em]"><span class="h-2 w-2 rounded-full" style="background:#a983ff;box-shadow:0 0 16px #a983ff"></span>19 piezas en el archivo
+      </div>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <div class="mb-12 flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-center md:justify-between"><label class="flex max-w-lg flex-1 items-center gap-3"><span class="h-5 w-5 text-white/35"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg></span><input data-project-search aria-label="Buscar en animación" class="w-full bg-transparent py-3 text-sm text-white outline-none placeholder:text-white/30" placeholder="Buscar en animación..."/></label>
+      <div class="flex items-center gap-3"><span class="text-[10px] font-bold uppercase tracking-[.16em] text-white/35">Ordenar por</span><select data-project-order aria-label="Ordenar por" class="rounded-full border border-white/15 bg-[#0b0b0b] px-4 py-2.5 text-xs font-bold text-white outline-none"><option selected="">Más recientes</option><option value="antiguo">Más antiguos</option></select>
+      </div>
+      </div>
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#8857d9] via-[#38245b] to-[#0b0710]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>K</span>
+      </div><img src="/src/assets/projects/kolyada.webp" alt="Imagen de Kolyada" class="absolute inset-0 h-full w-full object-cover object-center"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Animación</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">01</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Kolyada
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Diego Arce · 09 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#0868d8] via-[#102d56] to-[#05080c]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>Ó</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Animación</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">02</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Órbita
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Vera Cruz · 07 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#78aa62] via-[#294f29] to-[#071007]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>L</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Animación</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">03</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">La semilla
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Ana Pascual · 06 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#45b7b8] via-[#175253] to-[#061011]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>R</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Animación</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">04</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Ruido blanco
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Leo Casas · 11 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#e1a200] via-[#8d4710] to-[#130b03]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>P</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Animación</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">05</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Papiroflexia
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Eva Mora · 08 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#df4b35] via-[#61241d] to-[#0f0605]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>B</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Animación</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">06</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Bestiario
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Lara Mena · 12 min
+      </p>
+      </div>
+      </article>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/documentales -->
+    <template data-page="/categorias/documentales">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/documentales.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#63a7ff">La realidad, desde cerca
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Documentales
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Relatos que observan, investigan y preservan las historias reales de nuestro entorno y de quienes lo habitan.
+      </p>
+      <div class="mt-9 flex items-center gap-4 text-xs font-bold uppercase tracking-[.14em]"><span class="h-2 w-2 rounded-full" style="background:#63a7ff;box-shadow:0 0 16px #63a7ff"></span>32 piezas en el archivo
+      </div>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <div class="mb-12 flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-center md:justify-between"><label class="flex max-w-lg flex-1 items-center gap-3"><span class="h-5 w-5 text-white/35"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg></span><input data-project-search aria-label="Buscar en documentales" class="w-full bg-transparent py-3 text-sm text-white outline-none placeholder:text-white/30" placeholder="Buscar en documentales..."/></label>
+      <div class="flex items-center gap-3"><span class="text-[10px] font-bold uppercase tracking-[.16em] text-white/35">Ordenar por</span><select data-project-order aria-label="Ordenar por" class="rounded-full border border-white/15 bg-[#0b0b0b] px-4 py-2.5 text-xs font-bold text-white outline-none"><option selected="">Más recientes</option><option value="antiguo">Más antiguos</option></select>
+      </div>
+      </div>
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#0868d8] via-[#102d56] to-[#05080c]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>E</span>
+      </div><img src="/src/assets/projects/el-baile.webp" alt="Imagen de El baile" class="absolute inset-0 h-full w-full object-cover object-center"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Documental</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">01</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">El baile
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Lucía Valle · 22 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#45b7b8] via-[#175253] to-[#061011]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>M</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Documental</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">02</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Memoria del agua
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Sara Muñoz · 31 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#e1a200] via-[#8d4710] to-[#130b03]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>K</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Documental</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">03</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Kilómetro cero
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Raúl Nieto · 18 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#df4b35] via-[#61241d] to-[#0f0605]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>L</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Documental</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">04</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Las manos
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Celia Campos · 26 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#8857d9] via-[#38245b] to-[#0b0710]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>T</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Documental</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">05</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Turno de noche
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Marta Alba · 24 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#78aa62] via-[#294f29] to-[#071007]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>A</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Documental</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">06</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Aquí seguimos
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Joel Martín · 16 min
+      </p>
+      </div>
+      </article>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/fotografia -->
+    <template data-page="/categorias/fotografia">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/fotografia.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#ff725e">Historias en una sola imagen
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Fotografía
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Ensayos, retratos y series que detienen el tiempo para enseñarnos todo aquello que suele pasar desapercibido.
+      </p>
+      <div class="mt-9 flex items-center gap-4 text-xs font-bold uppercase tracking-[.14em]"><span class="h-2 w-2 rounded-full" style="background:#ff725e;box-shadow:0 0 16px #ff725e"></span>54 series en el archivo
+      </div>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <div class="mb-12 flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-center md:justify-between"><label class="flex max-w-lg flex-1 items-center gap-3"><span class="h-5 w-5 text-white/35"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg></span><input data-project-search aria-label="Buscar en fotografía" class="w-full bg-transparent py-3 text-sm text-white outline-none placeholder:text-white/30" placeholder="Buscar en fotografía..."/></label>
+      <div class="flex items-center gap-3"><span class="text-[10px] font-bold uppercase tracking-[.16em] text-white/35">Ordenar por</span><select data-project-order aria-label="Ordenar por" class="rounded-full border border-white/15 bg-[#0b0b0b] px-4 py-2.5 text-xs font-bold text-white outline-none"><option selected="">Más recientes</option><option value="antiguo">Más antiguos</option></select>
+      </div>
+      </div>
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#0868d8] via-[#102d56] to-[#05080c]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>L</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Serie fotográfica</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">01</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">La hora azul
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Marta Alba · 18 fotos
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#df4b35] via-[#61241d] to-[#0f0605]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>U</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Serie fotográfica</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">02</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Umbral
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Sara Muñoz · 24 fotos
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#e1a200] via-[#8d4710] to-[#130b03]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>E</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Serie fotográfica</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">03</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Extrarradio
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Joel Martín · 16 fotos
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#8857d9] via-[#38245b] to-[#0b0710]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>N</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Serie fotográfica</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">04</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Nudos
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Celia Campos · 21 fotos
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#78aa62] via-[#294f29] to-[#071007]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>D</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Serie fotográfica</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">05</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Después
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Álex Vera · 12 fotos
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#45b7b8] via-[#175253] to-[#061011]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>T</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Serie fotográfica</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">06</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Tránsito
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Irene Pardo · 20 fotos
+      </p>
+      </div>
+      </article>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: /categorias/otros-formatos -->
+    <template data-page="/categorias/otros-formatos">
+      <div class="min-h-screen bg-[#050505] text-white">
+      <main>
+      <section class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-y-0 right-0 hidden w-[46%] lg:block"><img src="/src/assets/cinemate-hero.png" alt="" class="h-full w-full object-cover opacity-55"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/35 to-transparent">
+      </div>
+      </div>
+      <div class="grain absolute inset-0 opacity-15">
+      </div>
+      <div class="relative mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"><a class="mb-14 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.18em] text-white/45 hover:text-white" href="/categorias"><span class="h-5 w-5 rotate-180"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg></span> Todas las categorías</a>
+      <div class="max-w-4xl">
+      <div class="flex items-center gap-4"><img src="/src/assets/identity/otros-formatos.png" alt="" width="56" height="56" class="shrink-0 object-contain h-12 w-12 sm:h-14 sm:w-14"/>
+      <p class="eyebrow" style="color:#e1a200">Sin etiquetas, sin límites
+      </p>
+      </div>
+      <h1 class="brand-font mt-5 text-[clamp(2.25rem,9.4vw,9rem)] leading-[.88] tracking-[-.05em]">Otros formatos
+      </h1>
+      <p class="mt-8 max-w-2xl text-base leading-7 text-white/60 sm:text-lg">Publicidad, ilustración, instalaciones y otras piezas que amplían los formatos del archivo.
+      </p>
+      <div class="mt-9 flex items-center gap-4 text-xs font-bold uppercase tracking-[.14em]"><span class="h-2 w-2 rounded-full" style="background:#e1a200;box-shadow:0 0 16px #e1a200"></span>21 piezas en el archivo
+      </div>
+      </div>
+      </div>
+      </section>
+      <section class="section-shell !pt-16">
+      <div class="mb-12 flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-center md:justify-between"><label class="flex max-w-lg flex-1 items-center gap-3"><span class="h-5 w-5 text-white/35"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg></span><input data-project-search aria-label="Buscar en otros formatos" class="w-full bg-transparent py-3 text-sm text-white outline-none placeholder:text-white/30" placeholder="Buscar en otros formatos..."/></label>
+      <div class="flex items-center gap-3"><span class="text-[10px] font-bold uppercase tracking-[.16em] text-white/35">Ordenar por</span><select data-project-order aria-label="Ordenar por" class="rounded-full border border-white/15 bg-[#0b0b0b] px-4 py-2.5 text-xs font-bold text-white outline-none"><option selected="">Más recientes</option><option value="antiguo">Más antiguos</option></select>
+      </div>
+      </div>
+      <p hidden data-project-status role="status" class="mb-5 rounded-xl border border-white/15 p-5 text-[#c9cdd7]">No hay proyectos disponibles para esta selección.
+      </p>
+      <div data-project-grid class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#e1a200] via-[#8d4710] to-[#130b03]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>F</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Pieza audiovisual</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">01</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Frecuencia UAH
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Laura Cano · 12 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#df4b35] via-[#61241d] to-[#0f0605]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>I</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Pieza audiovisual</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">02</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Intermitente
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2026</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Hugo Sanz · 08 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#0868d8] via-[#102d56] to-[#05080c]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>V</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Pieza audiovisual</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">03</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Voces del campus
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Eva Mora · 15 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#8857d9] via-[#38245b] to-[#0b0710]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>L</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Pieza audiovisual</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">04</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Loop
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2025</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Leo Casas · 06 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#78aa62] via-[#294f29] to-[#071007]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>A</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Pieza audiovisual</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">05</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">Archivo 04
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Lara Mena · 10 min
+      </p>
+      </div>
+      </article>
+      <article class="group">
+      <div class="relative aspect-[16/11] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#45b7b8] via-[#175253] to-[#061011]">
+      <div class="poster-art !inset-[5%_15%]" aria-hidden="true"><span>E</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+      </div><span data-project-type class="absolute left-5 top-5 rounded-full bg-black/45 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[.16em] backdrop-blur">Pieza audiovisual</span><span data-project-number class="absolute bottom-4 right-5 text-[10px] font-bold text-white/35">06</span>
+      </div>
+      <div class="px-2 pt-5">
+      <div class="flex items-start justify-between gap-4">
+      <h2 class="brand-font text-2xl">En directo
+      </h2><span data-project-year class="text-xs font-bold text-[#e1a200]">2024</span>
+      </div>
+      <p data-project-credit class="mt-2 text-sm text-white/45">Por Izan Rey · 17 min
+      </p>
+      </div>
+      </article>
+      </div>
+      </section>
+      </main>
+      <footer class="border-t border-white/10 px-5 py-10 sm:px-8 lg:px-12">
+      <div class="mx-auto flex max-w-[1344px] flex-col justify-between gap-5 text-xs text-white/40 sm:flex-row"><span>© <span data-current-year>2026</span> Cinemate CAV · Universidad de Alcalá</span><a class="font-bold uppercase tracking-wider hover:text-white" href="/">Volver al inicio</a>
+      </div>
+      </footer>
+      </div>
+    </template>
+
+    <!-- Vista: 404 -->
+    <template data-page="404">
+      <main class="grid min-h-screen place-items-center bg-[#050505] px-6 text-center text-white">
+      <div>
+      <p class="eyebrow">Error 404
+      </p>
+      <h1 class="brand-font mt-4 text-5xl text-[#e1a200]">FIN DE LA CINTA
+      </h1>
+      <p class="mt-5 text-[#c9cdd7]">La página que buscas no está en nuestro archivo.
+      </p><a href="/" class="button-primary mt-8">Volver al inicio</a>
+      </div>
+      </main>
+    </template>
+    <script type="module">
+      // Cada vista se edita directamente en este archivo. La URL elige qué vista mostrar.
+      const root = document.querySelector('#root');
+      const pages = new Map(
+        [...document.querySelectorAll('template[data-page]')].map((template) => [template.dataset.page, template]),
+      );
+      const path = location.pathname.replace(/\/(?:index\.html)?$/, '').replace(/\/+$/, '') || '/';
+      if (path !== '/') {
+        const header = root.querySelector('header');
+        root.replaceChildren((pages.get(path) ?? pages.get('404')).content.cloneNode(true));
+        if (pages.has(path)) {
+          root.firstElementChild.prepend(header);
+          header.querySelectorAll('nav a').forEach((link) => {
+            const href = link.getAttribute('href');
+            const active = path === href || (href !== '/' && path.startsWith(`${href}/`));
+            link.toggleAttribute('data-current', active);
+            if (href === '/publica') {
+              if (active) link.setAttribute('aria-current', 'page');
+              return;
+            }
+            link.classList.toggle('bg-[#0855c9]', active);
+            link.classList.toggle('text-white', active);
+            link.classList.toggle('text-[#e2e5eb]', !active);
+            link.classList.toggle('hover:bg-white/10', !active);
+            if (active) link.setAttribute('aria-current', 'page');
+            else link.removeAttribute('aria-current');
+          });
+        }
+        document.title = `${root.querySelector('h1').textContent.trim()} · CinemateCAV`;
+      }
+
+      root.querySelectorAll('[data-current-year]').forEach((element) => {
+        element.textContent = new Date().getFullYear();
+      });
+      function hideBrokenImage(image) {
+        if (image.closest('picture')) image.closest('picture').hidden = true;
+        else image.hidden = true;
+      }
+      root.addEventListener('error', (event) => {
+        if (event.target instanceof HTMLImageElement) hideBrokenImage(event.target);
+      }, true);
+      root.querySelectorAll('img').forEach((image) => {
+        if (image.complete && !image.naturalWidth) hideBrokenImage(image);
+      });
+
+      function normalize(value) {
+        return value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().trim();
+      }
+
+      // El catálogo y las categorías filtran y ordenan las tarjetas del HTML.
+      const grid = root.querySelector('[data-project-grid]');
+      if (grid) {
+        const cards = [...grid.querySelectorAll('article')].map((element) => {
+          const text = (selector) => element.querySelector(selector)?.textContent.trim() ?? '';
+          const type = normalize(text('[data-project-type]'));
+          return {
+            element,
+            type,
+            year: text('[data-project-year]'),
+            search: normalize(`${text('h2')} ${text('[data-project-credit]')} ${type} ${element.dataset.keywords ?? ''}`),
+          };
+        });
+        const search = root.querySelector('[data-project-search]');
+        const order = root.querySelector('[data-project-order]');
+        const filters = [...root.querySelectorAll('[data-project-filter]')];
+        const status = root.querySelector('[data-project-status]');
+        const params = new URLSearchParams(location.search);
+        const promotion = path === '/catalogo' ? params.get('promocion') : null;
+        const promotionSummary = root.querySelector('[data-promotion]');
+        if (promotion && promotionSummary) {
+          promotionSummary.hidden = false;
+          promotionSummary.querySelector('strong').textContent = promotion === 'anteriores'
+            ? 'Promociones anteriores a 2020' : `Promoción ${promotion}`;
+        }
+        if (search && path === '/catalogo') search.value = params.get('q') ?? '';
+        let filter = 'Todo';
+
+        function renderResults() {
+          const query = normalize(search?.value ?? '');
+          const sorted = [...cards];
+          if (['reciente', 'antiguo'].includes(order?.value)) {
+            sorted.sort((a, b) => (Number(a.year) - Number(b.year)) * (order.value === 'antiguo' ? 1 : -1));
+          }
+          let visible = 0;
+          sorted.forEach((card) => {
+            const matches = card.search.includes(query)
+              && (filter === 'Todo' || normalize(filter) === card.type)
+              && (!promotion || (promotion === 'anteriores' ? Number(card.year) < 2020 : card.year === promotion));
+            card.element.hidden = !matches;
+            if (matches) {
+              visible += 1;
+              const number = card.element.querySelector('[data-project-number]');
+              if (number) number.textContent = String(visible).padStart(2, '0');
+            }
+            grid.append(card.element);
+          });
+          if (status) status.hidden = visible > 0 || cards.length === 0;
+        }
+
+        search?.addEventListener('input', () => {
+          if (path === '/catalogo') {
+            if (search.value) params.set('q', search.value);
+            else params.delete('q');
+            const query = params.toString();
+            history.replaceState(history.state, '', `${location.pathname}${query ? `?${query}` : ''}${location.hash}`);
+          }
+          renderResults();
+        });
+        order?.addEventListener('change', renderResults);
+        filters.forEach((button) => button.addEventListener('click', () => {
+          filter = button.dataset.projectFilter;
+          filters.forEach((item) => {
+            const active = item === button;
+            item.classList.toggle('active', active);
+            item.setAttribute('aria-pressed', String(active));
+          });
+          renderResults();
+        }));
+        renderResults();
+      }
+
+      const form = root.querySelector('#publication-form');
+      if (form) {
+        const preview = root.querySelector('#publication-preview');
+        form.addEventListener('submit', (event) => {
+          event.preventDefault();
+          form.hidden = true;
+          preview.hidden = false;
+          preview.focus();
+        });
+        preview.querySelector('button').addEventListener('click', () => {
+          preview.hidden = true;
+          form.hidden = false;
+          form.reset();
+          form.querySelector('input').focus();
+        });
+      }
+    </script>
+    <!-- figma:body-end -->
+  </body>
+</html>
