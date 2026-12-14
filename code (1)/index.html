@@ -1545,8 +1545,21 @@
       const pages = new Map(
         [...document.querySelectorAll('template[data-page]')].map((template) => [template.dataset.page, template]),
       );
-      const path = location.pathname.replace(/\/(?:index\.html)?$/, '').replace(/\/+$/, '') || '/';
-      if (path !== '/') {
+      const path = location.pathname
+  .replace(/^\/PlataformaUAH/, '')
+  .replace(/\/(?:index\.html)?$/, '')
+  .replace(/\/+$/, '') || '/';
+
+document.querySelectorAll('template[data-page]').forEach((template) => {
+  template.content.querySelectorAll('a[href^="/"]').forEach((link) => {
+    const href = link.getAttribute('href');
+    if (!href.startsWith('/PlataformaUAH/')) {
+      link.setAttribute('href', `/PlataformaUAH${href}`);
+    }
+  });
+});
+
+if (path !== '/') {
         const header = root.querySelector('header');
         root.replaceChildren((pages.get(path) ?? pages.get('404')).content.cloneNode(true));
         if (pages.has(path)) {
